@@ -46,7 +46,6 @@ REPO_MAPPING = {
     "DesktopFramesPlus": "19_DesktopFramesPlus",
     "AromaCraft-Studio": "18_AromaCraft-Studio",
     "Subscription-Manager": "17_Subscription-Manager",
-    "chainflow-inspector": "15_chainflow-inspector",
     "Google-Photos-Takeout-Organizer": "14_Google-Photos-Takeout-Organizer",
     "14_Google-Photos-Takeout-Organizer": "14_Google-Photos-Takeout-Organizer",
     "AG-MONITOR-Smart-Video-Screening": "01_AG-MONITOR-Smart-Video-Screening",

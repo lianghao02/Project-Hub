@@ -142,27 +142,6 @@ const FALLBACK_PROJECTS = [
       "versionLabel": "線上"
     },
     {
-      "name": "鏈上金流追蹤站",
-      "category": "web",
-      "description": "查看公開鏈上資料的資金流向，涵蓋 Polymarket 與多鏈金流，以圖譜呈現關聯，協助取證與查核。",
-      "tags": [
-        "區塊鏈圖譜",
-        "金流取證",
-        "公開鏈上資料",
-        "鏈流診斷"
-      ],
-      "url": "https://github.com/lianghao02/chainflow-inspector",
-      "image": "images/banner_chainflow-inspector.webp",
-      "alt": "鏈上金流追蹤站封面",
-      "icon": "fa-link",
-      "iconColor": "#e11d48",
-      "badge": "免安裝網頁",
-      "badgeClass": "badge-web",
-      "version": "v1.6.2",
-      "action": "開始追蹤",
-      "featured": true
-    },
-    {
       "name": "固定支出管家",
       "category": "web",
       "description": "管理每月固定支出，明細一目了然。原生網頁搭配 Firebase 雙向同步。",
