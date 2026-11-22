@@ -3,7 +3,7 @@
 ## 核心元資料 (Metadata)
 - **Repository**：lianghao02/Project-Hub
 - **Branch**：main
-- **Commit SHA**：基準 9faa7e4；本輪版本同步提交請見 git log -1。
+- **Commit SHA**：`7984c64`（2026-11-22 已對齊展示總表與移除已廢止專案）
 - **Skill Version**：v1.0.0
 - **Task Type**：RELEASE
 - **Local Path Hint**：13_Project-Hub
@@ -11,7 +11,7 @@
 ---
 
 ## 目前狀態
-基地台 v3.3.1 與金融轉檔 v1.8.2 已於 GitHub 正式發布，本輪同步兩個展示版本及備援資料。
+2026-11-22：已完成全工作區 14 個公開展示專案最新發行版本同步，並移除已廢止之 `15_chainflow-inspector` 卡片與插畫說明（[data/projects.json](data/projects.json)、[README.md](README.md) 與 `assets/js/main.js` 一致）。以下保留前輪交接脈絡。
 
 ## 本輪目標
 依本輪 Release 授權與發布規範，將基地台 v3.3.0 更新為 v3.3.1、金融轉檔 v1.8.1 更新為 v1.8.2。
