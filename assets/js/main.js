@@ -71,7 +71,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#14b8a6",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "action": "開啟工坊",
       "featured": true
     },
@@ -113,7 +113,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#10b981",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
-      "version": "v1.3.2",
+      "version": "v1.3.3",
       "action": "打開手帳",
       "featured": false
     },
@@ -158,7 +158,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#f59e0b",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
-      "version": "v1.2.2",
+      "version": "v1.2.3",
       "action": "查看帳本",
       "featured": false
     },
@@ -179,7 +179,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#84cc16",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
-      "version": "v1.8.3",
+      "version": "v1.8.4",
       "action": "開始調配",
       "featured": false,
       "versionLabel": "線上"
@@ -201,7 +201,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#6366f1",
       "badge": "Windows 桌面",
       "badgeClass": "badge-native",
-      "version": "v11.6.0",
+      "version": "v11.7.0",
       "action": "開啟放大鏡",
       "featured": true
     },
@@ -222,7 +222,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#ef4444",
       "badge": "Windows 桌面",
       "badgeClass": "badge-native",
-      "version": "v4.8.0",
+      "version": "v4.8.1",
       "action": "開始轉檔",
       "featured": true,
       "versionLabel": "下載"
@@ -309,7 +309,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#8b5cf6",
       "badge": "AI 智慧",
       "badgeClass": "badge-ai",
-      "version": "V2.2.0",
+      "version": "V2.3.0",
       "action": "啟動機器人",
       "featured": false
     },
