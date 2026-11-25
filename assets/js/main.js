@@ -97,7 +97,7 @@ const FALLBACK_PROJECTS = [
       "featured": false
     },
     {
-      "name": "卡片行事曆手帳",
+      "name": "家庭行事曆",
       "category": "web",
       "description": "卡片式行事曆，配色淡雅，支援離線使用與 Google Apps Script 雲端同步。",
       "tags": [
@@ -108,13 +108,13 @@ const FALLBACK_PROJECTS = [
       ],
       "url": "https://calendar-family-lianghao02.web.app/",
       "image": "images/banner_Calendar-Card-App.webp",
-      "alt": "卡片行事曆手帳封面",
+      "alt": "家庭行事曆封面",
       "icon": "fa-calendar-check",
       "iconColor": "#10b981",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
       "version": "v1.3.3",
-      "action": "打開手帳",
+      "action": "開啟行事曆",
       "featured": false
     },
     {
@@ -185,7 +185,7 @@ const FALLBACK_PROJECTS = [
       "versionLabel": "線上"
     },
     {
-      "name": "影像鑑識放大鏡",
+      "name": "手機轉檔與錄影截圖",
       "category": "native",
       "description": "Windows 原生 C# .NET 8 影像鑑識工具，支援 iPhone 4K 60fps 與 HEIC 高速並行轉檔，細節銳化清楚。",
       "tags": [
@@ -196,17 +196,17 @@ const FALLBACK_PROJECTS = [
       ],
       "url": "https://github.com/lianghao02/Police-Image-Toolkit",
       "image": "images/banner_Police-Image-Toolkit.webp",
-      "alt": "影像鑑識放大鏡封面",
+      "alt": "手機轉檔與錄影截圖封面",
       "icon": "fa-eye",
       "iconColor": "#6366f1",
       "badge": "Windows 桌面",
       "badgeClass": "badge-native",
       "version": "v11.7.0",
-      "action": "開啟放大鏡",
+      "action": "開啟工具",
       "featured": true
     },
     {
-      "name": "PDF 印刷所",
+      "name": "PDF 轉檔與合併工具",
       "category": "native",
       "description": "掌握各式文件尺寸與排版，以 WinRT 縮圖與 STA 隔離完成轉檔，快速把文件合成 PDF。",
       "tags": [
@@ -217,7 +217,7 @@ const FALLBACK_PROJECTS = [
       ],
       "url": "https://github.com/lianghao02/PaperSwitch",
       "image": "images/banner_PaperSwitch.webp",
-      "alt": "PDF 印刷所封面",
+      "alt": "PDF 轉檔與合併工具封面",
       "icon": "fa-book-bookmark",
       "iconColor": "#ef4444",
       "badge": "Windows 桌面",
@@ -314,7 +314,7 @@ const FALLBACK_PROJECTS = [
       "featured": false
     },
     {
-      "name": "影音隱身斗篷",
+      "name": "影音人臉打碼工具",
       "category": "ai",
       "description": "對影音自動遮蔽人臉並標記語音區段：YuNet AI 追蹤、關鍵影格平滑補間、純聲學 VAD，100% 離線運轉。",
       "tags": [
@@ -325,13 +325,13 @@ const FALLBACK_PROJECTS = [
       ],
       "url": "https://github.com/lianghao02/ClipMask-AI",
       "image": "images/banner_ClipMask-AI.webp",
-      "alt": "影音隱身斗篷封面",
+      "alt": "影音人臉打碼工具封面",
       "icon": "fa-mask-face",
       "iconColor": "#5f8768",
       "badge": "AI 智慧",
       "badgeClass": "badge-ai",
       "version": "v1.3.0",
-      "action": "開始隱身",
+      "action": "開始打碼",
       "featured": false
     }
   ];
