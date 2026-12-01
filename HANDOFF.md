@@ -11,7 +11,7 @@
 ---
 
 ## 目前狀態
-2026-11-25：已完成全工作區 14 個公開展示專案最新已發布版本同步（含 `03` v11.7.0、`04` v2.6.0、`07` V2.3.0、`09` v4.8.1、`11` v1.3.3、`17` v1.2.3、`18` v1.8.4），並將 4 張卡片名稱調整為純功能直白命名（家庭行事曆、手機轉檔與錄影截圖、PDF 轉檔與合併工具、影音人臉打碼工具；[data/projects.json](data/projects.json)、[README.md](README.md) 與 `assets/js/main.js` 一致）並推送 `main` 更新 GitHub Pages。以下保留前輪交接脈絡。
+2026-12-01：新增 `kid-stock-monopoly`（**小股神新聞交易室**，`v0.1.0`，https://lianghao02.github.io/kid-stock-monopoly/）至公開展示站（共 15 個專案），補齊延續工具村風格之 `1200×400` 橫幅插畫 `images/banner_kid-stock-monopoly.webp`，並同步更新 [data/projects.json](data/projects.json)、[README.md](README.md) 與 `assets/js/main.js` 推送 `main` 更新 GitHub Pages。以下保留前輪交接脈絡。
 
 ## 本輪目標
 依本輪 Release 授權與發布規範，將基地台 v3.3.0 更新為 v3.3.1、金融轉檔 v1.8.1 更新為 v1.8.2。

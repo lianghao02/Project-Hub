@@ -142,6 +142,28 @@ const FALLBACK_PROJECTS = [
       "versionLabel": "線上"
     },
     {
+      "name": "小股神新聞交易室",
+      "category": "web",
+      "description": "親子與國小中高年級的存錢、消費與投資模擬遊戲。看新聞判讀行情，支援 5／10 天雙模式與離線 PWA 遊玩。",
+      "tags": [
+        "TypeScript",
+        "Vite PWA",
+        "親子理財",
+        "離線可玩"
+      ],
+      "url": "https://lianghao02.github.io/kid-stock-monopoly/",
+      "image": "images/banner_kid-stock-monopoly.webp",
+      "alt": "小股神新聞交易室封面",
+      "icon": "fa-chart-line",
+      "iconColor": "#d97706",
+      "badge": "免安裝網頁",
+      "badgeClass": "badge-web",
+      "version": "v0.1.0",
+      "action": "開始交易",
+      "featured": true,
+      "versionLabel": "線上"
+    },
+    {
       "name": "固定支出管家",
       "category": "web",
       "description": "管理每月固定支出，明細一目了然。原生網頁搭配 Firebase 雙向同步。",
