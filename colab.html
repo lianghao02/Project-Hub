@@ -154,6 +154,11 @@
       box-shadow: 0 6px 20px rgba(217, 119, 6, 0.25);
     }
 
+    .card-emerald {
+      border: 2px solid #059669;
+      box-shadow: 0 6px 20px rgba(5, 150, 105, 0.25);
+    }
+
     .card-locked {
       background: rgba(15, 23, 42, 0.7);
       border: 2px dashed #475569;
@@ -178,6 +183,7 @@
     .badge-blue { background: #0284c7; }
     .badge-purple { background: #7c3aed; }
     .badge-amber { background: #d97706; }
+    .badge-emerald { background: #059669; }
     .badge-gray { background: #334155; color: #94a3b8; }
 
     .quest-cost {
@@ -187,6 +193,7 @@
     .cost-blue { color: #38bdf8; }
     .cost-purple { color: #c084fc; }
     .cost-amber { color: #fbbf24; }
+    .cost-emerald { color: #34d399; }
     .cost-gray { color: #64748b; }
 
     .quest-title {
@@ -252,6 +259,16 @@
     }
     .btn-amber:hover {
       box-shadow: 0 6px 15px rgba(217, 119, 6, 0.6);
+      transform: scale(1.02);
+    }
+
+    .btn-emerald {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      border: 1px solid #34d399;
+      box-shadow: 0 4px 10px rgba(5, 150, 105, 0.4);
+    }
+    .btn-emerald:hover {
+      box-shadow: 0 6px 15px rgba(5, 150, 105, 0.6);
       transform: scale(1.02);
     }
 
@@ -415,6 +432,25 @@
         <div class="quest-actions">
           <a class="btn-quest btn-amber" href="https://colab.research.google.com/github/lianghao02/14_Google-Photos-Takeout-Organizer/blob/main/colab/03_老照片畫質修復與超解析度.ipynb" target="_blank" rel="noopener">
             🚀 開啟 Colab 執行修復 ➜
+          </a>
+        </div>
+      </article>
+
+      <!-- 工具卡片 04 -->
+      <article class="quest-card card-emerald">
+        <div>
+          <div class="quest-meta">
+            <span class="quest-badge badge-emerald">TOOL 04 • A+B 雙軌影片命名</span>
+            <span class="quest-cost cost-emerald">運算：CPU / GPU 雙軌</span>
+          </div>
+          <h2 class="quest-title">🎬 影片人物辨識與規格化命名工作台</h2>
+          <p class="quest-desc">
+            直接沿用 TOOL 02 既有人臉向量並融合手動範本照片，支援免 GPU 純日期規格化或 GPU 抽幀認人（YYYY-MM-DD_人名_原檔名），自動保護 Live Photo、同步改名 JSON 並附一鍵還原。
+          </p>
+        </div>
+        <div class="quest-actions">
+          <a class="btn-quest btn-emerald" href="https://colab.research.google.com/github/lianghao02/14_Google-Photos-Takeout-Organizer/blob/main/colab/04_影片人物辨識與規格化命名.ipynb" target="_blank" rel="noopener">
+            🚀 開啟 Colab 執行命名 ➜
           </a>
         </div>
       </article>
