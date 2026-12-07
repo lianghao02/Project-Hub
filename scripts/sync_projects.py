@@ -53,7 +53,7 @@ REPO_MAPPING = {
     "Smart-Photo-Organizer": "10_Smart-Photo-Organizer",
     "ClipMask-AI": "12_ClipMask-AI",
     "16_Wuxia-Typing-Legend": "16_Wuxia-Typing-Legend",
-    "kid-stock-monopoly": "kid-stock-monopoly",
+    "kid-stock-monopoly": "22_kid-stock-monopoly",
 }
 
 
