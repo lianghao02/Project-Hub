@@ -22,6 +22,28 @@
     "versionLabel": "線上"
   },
   {
+    "name": "車行軌跡手帳",
+    "category": "web",
+    "description": "本機離線分析車牌辨識報表：24H 跨夜柱狀圖拖曳、同廊道流向粗細軌跡、重複伴隨車組偵測與一鍵匯出 Excel。",
+    "tags": [
+      "HTML5",
+      "Leaflet.js",
+      "SheetJS",
+      "100% 離線"
+    ],
+    "url": "https://lianghao02.github.io/LPR-Track-Analyzer/",
+    "image": "images/banner_LPR-Track-Analyzer.webp",
+    "alt": "車行軌跡手帳封面",
+    "icon": "fa-route",
+    "iconColor": "#2b4c6f",
+    "badge": "免安裝網頁",
+    "badgeClass": "badge-web",
+    "version": "v1.0.0",
+    "action": "開啟手帳",
+    "featured": true,
+    "versionLabel": "線上"
+  },
+  {
     "name": "照片清冊工坊",
     "category": "web",
     "description": "把現場照片整理成標準 docx 照片清冊。純前端運作、不含巨集，另有 Tauri 桌面版。",

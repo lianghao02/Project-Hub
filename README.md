@@ -14,11 +14,12 @@ Project Hub 是對外展示專案定位、版本與下載入口的靜態網站�
 
 ---
 
-## 展示專案總覽（共 15 個工具）
+## 展示專案總覽（共 16 個工具）
 
 | 分類 | 工具名稱 / 說明 | 版本 | 入口 |
 |---|---|---|---|
 | 網頁（免安裝） | **基地台定位雷達**｜在地圖上快速定位基地台，依時間順序畫出移動軌跡，並支援現地導航 | `線上 v3.3.1` | [開啟雷達](https://lianghao02.github.io/Cell-Tower-Map-Locator/) |
+| 網頁（免安裝） | **車行軌跡手帳**｜本機離線分析車牌辨識報表：24H 跨夜柱狀圖拖曳、同廊道流向粗細軌跡、重複伴隨車組偵測與一鍵匯出 Excel | `線上 v1.0.0` | [開啟手帳](https://lianghao02.github.io/LPR-Track-Analyzer/) |
 | 網頁（免安裝） | **照片清冊工坊**｜把現場照片整理成標準 docx 照片清冊 | `v2.6.0` | [開啟工坊](https://lianghao02.github.io/Photo-Report-Generator/) |
 | 網頁（免安裝） | **金融資料轉檔機**｜轉換金融資料並保留前導零不被吞掉 | `v1.8.2` | [開始轉檔](https://lianghao02.github.io/Financial-Data-Parser/) |
 | 網頁（免安裝） | **家庭行事曆**｜卡片式行事曆，配色淡雅，支援離線使用與 Google Apps Script 雲端同步 | `v1.3.3` | [開啟行事曆](https://calendar-family-lianghao02.web.app/) |
@@ -105,7 +106,7 @@ python scripts/validate_projects.py
 ```text
 .
 ├─ assets/js/main.js              # 載入 metadata 並渲染卡片（含 file:/// 離線 FALLBACK_PROJECTS）
-├─ data/projects.json             # 展示資料單一來源（共 15 個工具）
+├─ data/projects.json             # 展示資料單一來源（共 16 個工具）
 ├─ docs/BASELINE.md               # 重構前網站基準
 ├─ downloads/                     # photo_report.html 使用的必要下載檔
 ├─ images/                        # 專案卡片圖片（含 banner_Wuxia-Typing-Legend.webp）
