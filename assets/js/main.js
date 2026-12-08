@@ -229,6 +229,28 @@ const FALLBACK_PROJECTS = [
       "versionLabel": "線上"
     },
     {
+      "name": "每日冰飲配比手帳",
+      "category": "web",
+      "description": "手機專用無加糖冰飲離線速查工具：依預計泡量一屏比較奶咖、奶茶、鴛鴦與純牛奶，支援熱萃急冷與 900 ml 搖搖杯防溢校核。",
+      "tags": [
+        "離線 PWA",
+        "防溢校核",
+        "熱萃急冷",
+        "手機手帳"
+      ],
+      "url": "https://lianghao02.github.io/Daily-Drink-Calculator/",
+      "image": "images/banner_Daily-Drink-Calculator.webp",
+      "alt": "每日冰飲配比手帳封面",
+      "icon": "fa-mug-hot",
+      "iconColor": "#8c4a27",
+      "badge": "免安裝網頁",
+      "badgeClass": "badge-web",
+      "version": "v1.0.0",
+      "action": "開啟手帳",
+      "featured": false,
+      "versionLabel": "線上"
+    },
+    {
       "name": "手機轉檔與錄影截圖",
       "category": "native",
       "description": "Windows 原生 C# .NET 8 影像鑑識工具，支援 iPhone 4K 60fps 與 HEIC 高速並行轉檔，細節銳化清楚。",

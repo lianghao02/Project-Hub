@@ -14,7 +14,7 @@ Project Hub 是對外展示專案定位、版本與下載入口的靜態網站�
 
 ---
 
-## 展示專案總覽（共 16 個工具）
+## 展示專案總覽（共 17 個工具）
 
 | 分類 | 工具名稱 / 說明 | 版本 | 入口 |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Project Hub 是對外展示專案定位、版本與下載入口的靜態網站�
 | 網頁（免安裝） | **小股神新聞交易室**｜親子與國小中高年級的存錢、消費與投資模擬遊戲，支援 5／10 天雙模式與離線 PWA 遊玩 | `線上 v0.1.0` | [開始交易](https://lianghao02.github.io/kid-stock-monopoly/) |
 | 網頁（免安裝） | **固定支出管家**｜管理每月固定支出，明細一目了然 | `v1.2.3` | [查看帳本](https://subscription-ledger-f77fd.web.app) |
 | 網頁（免安裝） | **精油調配工坊**｜精油配方調製與成本利潤雙模式試算，手機採雙欄工作區，可透過 Google Sheets 家庭共用 | `線上 v1.8.4` | [開始調配](https://lianghao02.github.io/AromaCraft-Studio/) |
+| 網頁（免安裝） | **每日冰飲配比手帳**｜手機專用無加糖冰飲離線速查工具：依預計泡量一屏比較奶咖、奶茶、鴛鴦與純牛奶，支援熱萃急冷與 900 ml 搖搖杯防溢校核 | `線上 v1.0.0` | [開啟手帳](https://lianghao02.github.io/Daily-Drink-Calculator/) |
 | Windows 桌面 | **手機轉檔與錄影截圖**｜Windows 原生 C# .NET 8 影像鑑識工具，支援 iPhone 4K 60fps 與 HEIC 高速並行轉檔，細節銳化清楚 | `v11.7.0` | [開啟工具](https://github.com/lianghao02/Police-Image-Toolkit) |
 | Windows 桌面 | **PDF 轉檔與合併工具**｜掌握各式文件尺寸與排版，以 WinRT 縮圖與 STA 隔離完成轉檔，快速把文件合成 PDF | `下載 v4.8.1` | [開始轉檔](https://github.com/lianghao02/PaperSwitch) |
 | Windows 桌面 | **桌面分區收納格**｜在桌面規劃分區面板，圖示自動歸位、智慧吸附，多組版面一鍵切換，免安裝可隨身攜帶 | `v2.11.2` | [整理桌面](https://github.com/lianghao02/DesktopFramesPlus) |
@@ -106,7 +107,7 @@ python scripts/validate_projects.py
 ```text
 .
 ├─ assets/js/main.js              # 載入 metadata 並渲染卡片（含 file:/// 離線 FALLBACK_PROJECTS）
-├─ data/projects.json             # 展示資料單一來源（共 16 個工具）
+├─ data/projects.json             # 展示資料單一來源（共 17 個工具）
 ├─ docs/BASELINE.md               # 重構前網站基準
 ├─ downloads/                     # photo_report.html 使用的必要下載檔
 ├─ images/                        # 專案卡片圖片（含 banner_Wuxia-Typing-Legend.webp）
