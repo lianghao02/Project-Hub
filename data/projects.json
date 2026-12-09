@@ -218,6 +218,28 @@
     "versionLabel": "線上"
   },
   {
+    "name": "充電檢測手帳",
+    "category": "web",
+    "description": "FNIRSI FNB58 充電頭與線材檢測工具：快速接線導引、儀器代號解讀、安全防呆與家庭器材履歷，單檔 100% 離線可用。",
+    "tags": [
+      "單檔 HTML",
+      "FNB58 接線",
+      "儀器代號查詢",
+      "100% 離線"
+    ],
+    "url": "https://lianghao02.github.io/USB-Charging-Inspector/",
+    "image": "images/banner_USB-Charging-Inspector.webp",
+    "alt": "充電檢測手帳封面",
+    "icon": "fa-plug-circle-bolt",
+    "iconColor": "#125a9c",
+    "badge": "免安裝網頁",
+    "badgeClass": "badge-web",
+    "version": "v1.0.1",
+    "action": "開始檢測",
+    "featured": false,
+    "versionLabel": "線上"
+  },
+  {
     "name": "手機轉檔與錄影截圖",
     "category": "native",
     "description": "Windows 原生 C# .NET 8 影像鑑識工具，支援 iPhone 4K 60fps 與 HEIC 高速並行轉檔，細節銳化清楚。",
