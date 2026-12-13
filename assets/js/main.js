@@ -406,6 +406,50 @@ let allProjects = [];
 let currentCategory = "all";
 let searchQuery = "";
 
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+// 離線內聯 SVG 圖示表（對應 data/projects.json 與介面所用之 fa-* 名稱）
+const ICON_PATHS = {
+  "fa-globe": '<circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 0 0 18M12 3a14.5 14.5 0 0 1 0 18"/>',
+  "fa-computer": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+  "fa-robot": '<rect x="4" y="8" width="16" height="11" rx="2"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/>',
+  "fa-compass": '<circle cx="12" cy="12" r="9"/><polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"/>',
+  "fa-route": '<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H14a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h5.5"/>',
+  "fa-scroll": '<path d="M8 4h11a2 2 0 0 1 2 2v2h-3V6"/><path d="M18 6v11a3 3 0 0 1-3 3H6a2 2 0 0 1-2-2v-2h11v2"/><path d="M8 4a2 2 0 0 0-2 2v10M10 9h5M10 13h4"/>',
+  "fa-calculator": '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',
+  "fa-calendar-check": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/>',
+  "fa-feather-pointed": '<path d="M20.2 3.8a5.5 5.5 0 0 0-7.8 0L4 12.2V20h7.8l8.4-8.4a5.5 5.5 0 0 0 0-7.8Z"/><path d="M16 8 3 21M17.5 15H9"/>',
+  "fa-chart-line": '<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/>',
+  "fa-coins": '<ellipse cx="9.5" cy="7" rx="5.5" ry="2.5"/><path d="M4 7v5c0 1.4 2.5 2.5 5.5 2.5S15 13.4 15 12V7"/><path d="M4 12v5c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5v-5"/><path d="M15 9.8c2.8.3 5 1.3 5 2.5v4.7c0 1.2-2.2 2.2-5 2.5"/>',
+  "fa-spa": '<path d="M12 3c2.5 3.5 4 6.5 4 9.5a4 4 0 0 1-8 0C8 9.5 9.5 6.5 12 3Z"/><path d="M5 12c2.5.5 4.8 2 6.2 4.5-3.2.5-5.8-.7-7.2-3.5 0 0 .5-.8 1-1Z"/><path d="M19 12c-2.5.5-4.8 2-6.2 4.5 3.2.5 5.8-.7 7.2-3.5 0 0-.5-.8-1-1Z"/>',
+  "fa-mug-hot": '<path d="M4 10h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6Z"/><path d="M16 11h2a2.5 2.5 0 0 1 0 5h-2M7 6c0-1 .8-1.5.8-2.5M11 6c0-1 .8-1.5.8-2.5"/>',
+  "fa-eye": '<path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/>',
+  "fa-book-bookmark": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/><path d="M12 3v7l2-1.5L16 10V3"/>',
+  "fa-cubes-stacked": '<path d="M12 3 7 5.8v5.4L12 14l5-2.8V5.8L12 3Z"/><path d="M7 11.2 2 14v5.2L7 22l5-2.8"/><path d="M17 11.2 22 14v5.2L17 22l-5-2.8"/>',
+  "fa-cloud-arrow-down": '<path d="M18 16.5a4 4 0 0 0 .5-7.9A5.5 5.5 0 0 0 7.7 7.4 4.5 4.5 0 0 0 6 16.2"/><path d="M12 12v8m-3-3 3 3 3-3"/>',
+  "fa-crosshairs": '<circle cx="12" cy="12" r="7"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="1.5"/>',
+  "fa-gears": '<circle cx="9.5" cy="12" r="3"/><path d="M9.5 6.5V5m0 14v-1.5M4 12h1.5m9 0H16M5.6 8.1l1.1 1.1m5.6 5.6 1.1 1.1m0-7.8-1.1 1.1m-5.6 5.6-1.1 1.1"/><circle cx="17.5" cy="16.5" r="2"/><path d="M17.5 13v-1m0 9v-1M14 16.5h-1m9 0h-1"/>',
+  "fa-mask-face": '<rect x="5" y="7" width="14" height="10" rx="4"/><path d="M5 10H3.5a2 2 0 0 0 0 4H5M19 10h1.5a2 2 0 0 1 0 4H19M9 11h6M9.5 14h5"/>',
+  "fa-star": '<polygon points="12 2.5 14.9 8.4 21.4 9.3 16.7 13.9 17.8 20.4 12 17.3 6.2 20.4 7.3 13.9 2.6 9.3 9.1 8.4 12 2.5" fill="currentColor" stroke="none"/>',
+  "fa-book-open": '<path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 0 2 19.5v-14Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 1 2.5 2.5v-14Z"/>',
+  "fa-arrow-right": '<path d="M5 12h14m-6-6 6 6-6 6"/>',
+  "fa-folder-open": '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v2H7.5a2 2 0 0 0-1.9 1.4L3 19V7Z"/><path d="M5.6 12.4A2 2 0 0 1 7.5 11H21l-2.2 6.6A2 2 0 0 1 16.9 19H3l2.6-6.6Z"/>'
+};
+
+function createSvgIcon(iconName, extraClass = "") {
+  const svg = document.createElementNS(SVG_NS, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", "2");
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("class", extraClass ? `icon ${extraClass}` : "icon");
+  svg.innerHTML = ICON_PATHS[iconName] || ICON_PATHS["fa-compass"];
+  return svg;
+}
+
 function element(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -413,12 +457,20 @@ function element(tag, className, text) {
   return node;
 }
 
+function applyFallbackTile(banner, project, category) {
+  if (banner.classList.contains("is-tile")) return;
+  const ink = project.iconColor || category?.color || "#334155";
+  banner.style.setProperty("--tile-bg", `color-mix(in srgb, ${ink} 20%, #FFFFFF)`);
+  banner.style.setProperty("--tile-ink", ink);
+  banner.classList.add("is-tile");
+  const emblem = element("span", "tile-emblem");
+  emblem.setAttribute("aria-hidden", "true");
+  emblem.append(createSvgIcon(project.icon));
+  banner.append(emblem);
+}
+
 function createCard(project) {
-  const card = element("a", `card${project.featured ? " is-featured" : ""}`);
-  card.href = project.url;
-  card.target = "_blank";
-  card.rel = "noopener noreferrer";
-  card.setAttribute("aria-label", `${project.name}：${project.action}`);
+  const card = element("article", `card${project.featured ? " is-featured" : ""}`);
 
   // Banner 容器
   const banner = element("div", "card-banner");
@@ -426,11 +478,11 @@ function createCard(project) {
   // 精選作品星標徽章
   if (project.featured) {
     const featuredBadge = element("span", "featured-badge");
-    featuredBadge.innerHTML = '<i class="fa-solid fa-star" aria-hidden="true"></i> 精選';
+    featuredBadge.append(createSvgIcon("fa-star"), " 精選");
     banner.append(featuredBadge);
   }
 
-  // 專案封面：各專案獨立情境插畫。
+  // 專案封面：各專案獨立情境插畫，載入失敗或離線時無縫降級為內建備援 tile。
   const category = categories[project.category];
   if (USE_ARTWORK && project.image) {
     const image = document.createElement("img");
@@ -440,16 +492,13 @@ function createCard(project) {
     image.decoding = "async";
     image.width = 1200;
     image.height = 400;
+    image.addEventListener("error", () => {
+      image.remove();
+      applyFallbackTile(banner, project, category);
+    }, { once: true });
     banner.append(image);
   } else {
-    const ink = project.iconColor || category?.color || "#334155";
-    banner.style.setProperty("--tile-bg", `color-mix(in srgb, ${ink} 20%, #FFFFFF)`);
-    banner.style.setProperty("--tile-ink", ink);
-    banner.classList.add("is-tile");
-    const emblem = element("span", "tile-emblem");
-    emblem.setAttribute("aria-hidden", "true");
-    emblem.append(element("i", `fa-solid ${project.icon}`));
-    banner.append(emblem);
+    applyFallbackTile(banner, project, category);
   }
 
   // 卡片主體
@@ -466,29 +515,33 @@ function createCard(project) {
     meta.append(versionTag);
   }
 
-  // 專案標題
+  // 專案標題（含合規主連結，透過 ::after 延伸覆蓋整張卡片）
   const title = element("h3", "card-title");
-  const icon = element("i", `fa-solid ${project.icon} card-title-icon`);
+  const primaryLink = element("a", "card-title-link");
+  primaryLink.href = project.url;
+  primaryLink.target = "_blank";
+  primaryLink.rel = "noopener noreferrer";
+  primaryLink.setAttribute("aria-label", `${project.name}：${project.action}`);
+
+  const icon = createSvgIcon(project.icon, "card-title-icon");
   icon.style.color = project.iconColor || categories[project.category]?.color || "#526f94";
-  icon.setAttribute("aria-hidden", "true");
-  title.append(icon, ` ${project.name}`);
+  primaryLink.append(icon, document.createTextNode(project.name));
+  title.append(primaryLink);
 
   // 專案描述
   const desc = element("p", "card-desc", project.description);
 
-  // 技術標籤庫（支援點擊即時過濾）
+  // 技術標籤庫（獨立原生按鈕，支援點擊即時過濾與鍵盤操作）
   const tags = element("div", "tags");
   if (Array.isArray(project.tags)) {
     const activeQuery = searchQuery.trim().toLowerCase();
     project.tags.forEach((tag) => {
       const isTagActive = activeQuery && activeQuery === tag.toLowerCase();
-      const tagEl = element("span", `tag${isTagActive ? " is-active" : ""}`, tag);
-      tagEl.setAttribute("role", "button");
-      tagEl.setAttribute("tabindex", "0");
+      const tagEl = element("button", `tag${isTagActive ? " is-active" : ""}`, tag);
+      tagEl.type = "button";
+      tagEl.setAttribute("aria-pressed", isTagActive ? "true" : "false");
       tagEl.title = isTagActive ? `取消「${tag}」篩選` : `點擊篩選「${tag}」相關工具`;
-      const handleTagClick = (event) => {
-        event.preventDefault();
-        event.stopPropagation();
+      tagEl.addEventListener("click", () => {
         const searchInput = document.getElementById("project-search");
         if (searchQuery.trim().toLowerCase() === tag.toLowerCase()) {
           searchQuery = "";
@@ -497,37 +550,25 @@ function createCard(project) {
         }
         if (searchInput) searchInput.value = searchQuery;
         applyFilter();
-      };
-      tagEl.addEventListener("click", handleTagClick);
-      tagEl.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          handleTagClick(event);
-        }
       });
       tags.append(tagEl);
     });
   }
 
-  // 卡片底部（行動指引 + 可選說明頁按鈕 + 箭頭按鈕）
+  // 卡片底部（行動指引 + 可選說明頁連結 + 視覺行動膠囊）
   const footer = element("div", "card-footer");
   const footerLeft = element("div", "card-footer-left");
   const actionHint = element("span", "action-hint", project.url.includes("github.io") ? "免安裝" : "開源專案");
   footerLeft.append(actionHint);
   if (project.guideUrl && typeof project.guideUrl === "string" && project.guideUrl.trim()) {
-    const guideBtn = element("button", "guide-btn");
-    guideBtn.type = "button";
-    guideBtn.innerHTML = `<i class="fa-solid fa-book-open" aria-hidden="true"></i> ${project.guideLabel || "專案說明"}`;
-    guideBtn.addEventListener("click", (event) => {
-      event.preventDefault();
-      event.stopPropagation();
-      window.location.href = project.guideUrl;
-    });
-    footerLeft.append(guideBtn);
+    const guideLink = element("a", "guide-btn");
+    guideLink.href = project.guideUrl;
+    guideLink.append(createSvgIcon("fa-book-open"), ` ${project.guideLabel || "專案說明"}`);
+    footerLeft.append(guideLink);
   }
   const actionBtn = element("span", "action-btn", `${project.action} `);
-  const arrow = element("i", "fa-solid fa-arrow-right");
-  arrow.setAttribute("aria-hidden", "true");
-  actionBtn.append(arrow);
+  actionBtn.setAttribute("aria-hidden", "true");
+  actionBtn.append(createSvgIcon("fa-arrow-right"));
   footer.append(footerLeft, actionBtn);
 
   body.append(meta, title, desc, tags, footer);
@@ -553,7 +594,7 @@ function renderEmptyState(query) {
   const container = document.getElementById("projects");
   const empty = element("div", "empty-state");
   const icon = element("div", "empty-icon");
-  icon.innerHTML = '<i class="fa-solid fa-folder-open" aria-hidden="true"></i>';
+  icon.append(createSvgIcon("fa-folder-open"));
 
   const title = element("h3", "empty-title", "未找到符合的專案作品");
   const desc = element(
@@ -563,6 +604,7 @@ function renderEmptyState(query) {
   );
 
   const resetBtn = element("button", "reset-btn", "清除搜尋條件");
+  resetBtn.type = "button";
   resetBtn.addEventListener("click", () => {
     const input = document.getElementById("project-search");
     if (input) input.value = "";
@@ -612,9 +654,8 @@ function applyFilter() {
       const header = element("div", "section-header");
       const info = element("div", "section-info");
       const title = element("h2", "section-title");
-      const icon = element("i", `fa-solid ${category.icon}`);
+      const icon = createSvgIcon(category.icon);
       icon.style.color = category.color;
-      icon.setAttribute("aria-hidden", "true");
       title.append(icon, ` ${category.title}`);
       info.append(title, element("p", "section-desc", category.description));
 

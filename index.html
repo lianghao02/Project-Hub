@@ -7,11 +7,17 @@
   <meta name="author" content="LiangHao">
   <title>LiangHao's Project Hub | 工具村</title>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/game-2d-tokens.css">
   <style>
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    .icon {
+      width: 1em;
+      height: 1em;
+      display: inline-block;
+      vertical-align: -0.125em;
+      flex-shrink: 0;
+    }
 
     body {
       margin: 0;
@@ -119,9 +125,9 @@
       font-weight: 800;
       color: var(--game-text-main);
     }
-    .stat-pill i {
+    .stat-pill .icon {
       color: #B45309;
-      font-size: 0.75rem;
+      font-size: 0.78rem;
     }
     .stat-pill strong {
       font-weight: 900;
@@ -440,7 +446,7 @@
       align-items: center;
       gap: 0.45rem;
     }
-    .section-title i {
+    .section-title .icon {
       font-size: 1.05rem;
     }
     .section-desc {
@@ -484,9 +490,25 @@
       transform: translate(-1px, -2px);
       box-shadow: 2px 7px 0 var(--game-border-color);
     }
-    .card:focus-visible, .github-btn:focus-visible, .brand:focus-visible, .tab-btn:focus-visible, .search-input:focus-visible, .tag:focus-visible {
+    .card:focus-visible, .card:has(.card-title-link:focus-visible), .github-btn:focus-visible, .brand:focus-visible, .tab-btn:focus-visible, .search-input:focus-visible, .search-clear:focus-visible, .tag:focus-visible, .guide-btn:focus-visible {
       outline: 3px solid var(--game-gold);
       outline-offset: 2px;
+    }
+    .card-title-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title-link::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+    .card-title-link:focus-visible {
+      outline: none;
     }
 
     /* 鎮派絕學 (Featured Card Highlight) */
@@ -502,6 +524,7 @@
       top: 0.6rem;
       left: 0.6rem;
       z-index: 2;
+      pointer-events: none;
       display: inline-flex;
       align-items: center;
       gap: 0.3rem;
@@ -626,6 +649,9 @@
       margin-bottom: 0.75rem;
     }
     .tag {
+      position: relative;
+      z-index: 2;
+      font-family: inherit;
       font-size: 0.72rem;
       font-weight: 700;
       color: var(--game-text-main);
@@ -693,6 +719,8 @@
       flex-wrap: wrap;
     }
     .guide-btn {
+      position: relative;
+      z-index: 2;
       display: inline-flex;
       align-items: center;
       gap: 0.3rem;
@@ -881,23 +909,23 @@
     <div class="header-inner">
       <div class="brand-group">
         <a href="#" class="brand" aria-label="回到 LiangHao Project Hub 首頁">
-          <span class="brand-icon" aria-hidden="true"><i class="fa-solid fa-gamepad"></i></span>
+          <span class="brand-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="18" cy="13" r="1" fill="currentColor" stroke="none"/></svg></span>
           <span class="brand-title">LiangHao <span>工具村</span></span>
         </a>
         <span class="brand-subtitle">免安裝網頁・Windows 桌面・AI 智慧工具</span>
       </div>
       <div class="header-right">
         <div class="hero-stats-line" aria-label="專案亮點統計">
-          <span class="stat-pill"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> <strong id="total-projects-stat">15</strong> 個工具</span>
-          <span class="stat-pill"><i class="fa-solid fa-cubes" aria-hidden="true"></i> <strong>3</strong> 大分區</span>
-          <span class="stat-pill"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> 本機處理優先</span>
+          <span class="stat-pill"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="m2 13 10 5 10-5"/><path d="m2 18 10 5 10-5"/></svg> <strong id="total-projects-stat">15</strong> 個工具</span>
+          <span class="stat-pill"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg> <strong>3</strong> 大分區</span>
+          <span class="stat-pill"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M12 2v20"/></svg> 本機處理優先</span>
         </div>
         <a href="colab.html" class="colab-nav-btn" aria-label="前往 AI 雲端工具箱 (Google Colab Hub)">
-          <i class="fa-solid fa-cloud-bolt" aria-hidden="true"></i>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="m13 11-2 4h3l-2 4"/></svg>
           <span>🎮 雲端工具箱</span>
         </a>
         <a href="https://github.com/lianghao02" target="_blank" rel="noopener noreferrer" class="github-btn" aria-label="前往 LiangHao 的 GitHub 個人主頁">
-          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.6c-2.66-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.18s1-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.49 5.92a2.86 2.86 0 0 1 .82 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
           <span>GitHub</span>
         </a>
       </div>
@@ -922,9 +950,9 @@
     </div>
 
     <div class="search-box">
-      <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+      <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
       <input type="text" id="project-search" class="search-input" placeholder="搜尋工具或標籤（按 / 聚焦）" aria-label="搜尋專案">
-      <button id="search-clear" class="search-clear" aria-label="清除搜尋內容"><i class="fa-solid fa-xmark"></i></button>
+      <button type="button" id="search-clear" class="search-clear" aria-label="清除搜尋內容"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
   </div>
 
@@ -932,7 +960,7 @@
   <div class="colab-portal-container">
     <a href="colab.html" class="colab-portal-card" aria-label="前往 AI 雲端工具箱">
       <div class="colab-portal-icon" aria-hidden="true">
-        <i class="fa-solid fa-cloud-bolt"></i>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="m13 11-2 4h3l-2 4"/></svg>
       </div>
       <div class="colab-portal-content">
         <div class="colab-portal-badge-group">
@@ -971,17 +999,17 @@
       <div>
         <div class="footer-col-title">相關連結</div>
         <ul class="footer-links">
-          <li><a href="colab.html" class="footer-link"><i class="fa-solid fa-cloud-bolt"></i> 🎮 AI 雲端工具箱 (Colab Hub)</a></li>
-          <li><a href="https://github.com/lianghao02" target="_blank" rel="noopener noreferrer" class="footer-link"><i class="fa-brands fa-github"></i> GitHub Profile</a></li>
-          <li><a href="wuxia_typing.html" class="footer-link"><i class="fa-solid fa-keyboard"></i> 武俠打字傳・玩法與開發歷程</a></li>
-          <li><a href="photo_report.html" class="footer-link"><i class="fa-solid fa-file-excel"></i> 經典照片清冊工具</a></li>
+          <li><a href="colab.html" class="footer-link"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="m13 11-2 4h3l-2 4"/></svg> 🎮 AI 雲端工具箱 (Colab Hub)</a></li>
+          <li><a href="https://github.com/lianghao02" target="_blank" rel="noopener noreferrer" class="footer-link"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.6c-2.66-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.18s1-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.49 5.92a2.86 2.86 0 0 1 .82 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg> GitHub Profile</a></li>
+          <li><a href="wuxia_typing.html" class="footer-link"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M10 13h.01M14 13h.01M18 13h.01M8 16h8"/></svg> 武俠打字傳・玩法與開發歷程</a></li>
+          <li><a href="photo_report.html" class="footer-link"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9.5 12.5l5 5M14.5 12.5l-5 5"/></svg> 經典照片清冊工具</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <div>© <span id="year"></span> LiangHao. All rights reserved. 目前共展示 <span id="project-count">0</span> 個工具。</div>
-      <button class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="返回頁面頂端">
-        <i class="fa-solid fa-arrow-up"></i> 返回頂端
+      <button type="button" class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="返回頁面頂端">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19V5m-7 7 7-7 7 7"/></svg> 返回頂端
       </button>
     </div>
   </footer>
