@@ -57,7 +57,7 @@ const FALLBACK_PROJECTS = [
     {
       "name": "車行軌跡手帳",
       "category": "web",
-      "description": "本機離線分析車牌辨識報表：24H 跨夜柱狀圖拖曳、同廊道流向粗細軌跡、重複伴隨車組偵測與一鍵匯出 Excel。",
+      "description": "離線整理車牌辨識報表，支援跨夜篩選、多車比對、時空共現、逐筆核對去重來源及六表 Excel 匯出。",
       "tags": [
         "HTML5",
         "Leaflet.js",
@@ -71,7 +71,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#2b4c6f",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "action": "開啟手帳",
       "featured": true,
       "versionLabel": "線上"

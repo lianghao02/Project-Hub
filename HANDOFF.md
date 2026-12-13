@@ -11,6 +11,9 @@
 ---
 
 ## 目前狀態
+2026-12-13　[車行軌跡手帳 v1.1.0](https://github.com/lianghao02/LPR-Track-Analyzer/tree/v1.1.0) 對應主程式提交 090e67e。同步作品卡片、README 及備援快取，列出資料核對與六表匯出。展示站以 4ca5a17 為本次變更基準，其他作品不變。
+
+## 歷史交接
 2026-12-08：新增 `Daily-Drink-Calculator`（**每日冰飲配比手帳**，`v1.0.0`，https://lianghao02.github.io/Daily-Drink-Calculator/）至公開展示站（共 17 個專案），補齊延續工具村風格之 `1200×400` 橫幅插畫 `images/banner_Daily-Drink-Calculator.webp`，並同步更新 [data/projects.json](data/projects.json)、[README.md](README.md)、[docs/BANNER-ARTWORK.md](docs/BANNER-ARTWORK.md) 與 `assets/js/main.js` 推送 `main` 更新 GitHub Pages。
 
 2026-12-07：新增 `LPR-Track-Analyzer`（**車行軌跡手帳**，`v1.0.0`，https://lianghao02.github.io/LPR-Track-Analyzer/）至公開展示站（共 16 個專案），補齊延續工具村風格之 `1200×400` 橫幅插畫 `images/banner_LPR-Track-Analyzer.webp`，並同步更新 [data/projects.json](data/projects.json)、[README.md](README.md)、[docs/BANNER-ARTWORK.md](docs/BANNER-ARTWORK.md) 與 `assets/js/main.js` 推送 `main` 更新 GitHub Pages。
