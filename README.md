@@ -19,7 +19,7 @@ Project Hub 是對外展示專案定位、版本與下載入口的靜態網站�
 | 分類 | 工具名稱 / 說明 | 版本 | 入口 |
 |---|---|---|---|
 | 網頁（免安裝） | **基地台定位雷達**｜在地圖上快速定位基地台，依時間順序畫出移動軌跡，並支援現地導航 | `線上 v3.3.1` | [開啟雷達](https://lianghao02.github.io/Cell-Tower-Map-Locator/) |
-| 網頁（免安裝） | **車行軌跡手帳**｜離線整理車牌辨識報表，支援跨夜篩選、多車比對、時空共現、逐筆核對去重來源及六表 Excel 匯出 | `線上 v1.1.0` | [開啟手帳](https://lianghao02.github.io/LPR-Track-Analyzer/) |
+| 網頁（免安裝） | **車行軌跡手帳**｜離線整理車牌辨識報表，支援跨夜篩選、多車比對、時空共現、逐筆核對去重來源及六表 Excel 匯出 | `線上 v1.1.1` | [開啟手帳](https://lianghao02.github.io/LPR-Track-Analyzer/) |
 | 網頁（免安裝） | **照片清冊工坊**｜把現場照片整理成標準 docx 照片清冊 | `v2.6.0` | [開啟工坊](https://lianghao02.github.io/Photo-Report-Generator/) |
 | 網頁（免安裝） | **金融資料轉檔機**｜轉換金融資料並保留前導零不被吞掉 | `v1.8.2` | [開始轉檔](https://lianghao02.github.io/Financial-Data-Parser/) |
 | 網頁（免安裝） | **家庭行事曆**｜卡片式行事曆，配色淡雅，支援離線使用與 Google Apps Script 雲端同步 | `v1.3.3` | [開啟行事曆](https://calendar-family-lianghao02.web.app/) |

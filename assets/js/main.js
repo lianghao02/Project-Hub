@@ -71,7 +71,7 @@ const FALLBACK_PROJECTS = [
       "iconColor": "#2b4c6f",
       "badge": "免安裝網頁",
       "badgeClass": "badge-web",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "action": "開啟手帳",
       "featured": true,
       "versionLabel": "線上"
