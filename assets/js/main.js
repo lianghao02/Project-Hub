@@ -251,6 +251,28 @@ const FALLBACK_PROJECTS = [
       "versionLabel": "線上"
     },
     {
+      "name": "本機便箋手帳",
+      "category": "web",
+      "description": "100% 本機離線 Google Keep 風格圖文便箋：支援剪貼簿貼圖、縮圖網格與雙層旋轉燈箱、待辦清單、垃圾桶復原、ZIP 備份與單張轉傳 Telegram。",
+      "tags": [
+        "離線 PWA",
+        "圖文燈箱",
+        "待辦清單",
+        "ZIP 備份"
+      ],
+      "url": "https://lianghao02.github.io/Local-Keep-Notes/",
+      "image": "images/banner_Local-Keep-Notes.webp",
+      "alt": "本機便箋手帳封面",
+      "icon": "fa-note-sticky",
+      "iconColor": "#b45309",
+      "badge": "免安裝網頁",
+      "badgeClass": "badge-web",
+      "version": "v1.0.0",
+      "action": "開啟手帳",
+      "featured": true,
+      "versionLabel": "線上"
+    },
+    {
       "name": "手機轉檔與錄影截圖",
       "category": "native",
       "description": "Windows 原生 C# .NET 8 影像鑑識工具，支援 iPhone 4K 60fps 與 HEIC 高速並行轉檔，細節銳化清楚。",
@@ -423,6 +445,7 @@ const ICON_PATHS = {
   "fa-coins": '<ellipse cx="9.5" cy="7" rx="5.5" ry="2.5"/><path d="M4 7v5c0 1.4 2.5 2.5 5.5 2.5S15 13.4 15 12V7"/><path d="M4 12v5c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5v-5"/><path d="M15 9.8c2.8.3 5 1.3 5 2.5v4.7c0 1.2-2.2 2.2-5 2.5"/>',
   "fa-spa": '<path d="M12 3c2.5 3.5 4 6.5 4 9.5a4 4 0 0 1-8 0C8 9.5 9.5 6.5 12 3Z"/><path d="M5 12c2.5.5 4.8 2 6.2 4.5-3.2.5-5.8-.7-7.2-3.5 0 0 .5-.8 1-1Z"/><path d="M19 12c-2.5.5-4.8 2-6.2 4.5 3.2.5 5.8-.7 7.2-3.5 0 0-.5-.8-1-1Z"/>',
   "fa-mug-hot": '<path d="M4 10h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6Z"/><path d="M16 11h2a2.5 2.5 0 0 1 0 5h-2M7 6c0-1 .8-1.5.8-2.5M11 6c0-1 .8-1.5.8-2.5"/>',
+  "fa-note-sticky": '<path d="M5 3h14a2 2 0 0 1 2 2v9l-7 7H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 21v-5a2 2 0 0 1 2-2h5"/>',
   "fa-eye": '<path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/>',
   "fa-book-bookmark": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/><path d="M12 3v7l2-1.5L16 10V3"/>',
   "fa-cubes-stacked": '<path d="M12 3 7 5.8v5.4L12 14l5-2.8V5.8L12 3Z"/><path d="M7 11.2 2 14v5.2L7 22l5-2.8"/><path d="M17 11.2 22 14v5.2L17 22l-5-2.8"/>',

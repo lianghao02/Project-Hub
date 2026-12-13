@@ -218,6 +218,28 @@
     "versionLabel": "線上"
   },
   {
+    "name": "本機便箋手帳",
+    "category": "web",
+    "description": "100% 本機離線 Google Keep 風格圖文便箋：支援剪貼簿貼圖、縮圖網格與雙層旋轉燈箱、待辦清單、垃圾桶復原、ZIP 備份與單張轉傳 Telegram。",
+    "tags": [
+      "離線 PWA",
+      "圖文燈箱",
+      "待辦清單",
+      "ZIP 備份"
+    ],
+    "url": "https://lianghao02.github.io/Local-Keep-Notes/",
+    "image": "images/banner_Local-Keep-Notes.webp",
+    "alt": "本機便箋手帳封面",
+    "icon": "fa-note-sticky",
+    "iconColor": "#b45309",
+    "badge": "免安裝網頁",
+    "badgeClass": "badge-web",
+    "version": "v1.0.0",
+    "action": "開啟手帳",
+    "featured": true,
+    "versionLabel": "線上"
+  },
+  {
     "name": "手機轉檔與錄影截圖",
     "category": "native",
     "description": "Windows 原生 C# .NET 8 影像鑑識工具，支援 iPhone 4K 60fps 與 HEIC 高速並行轉檔，細節銳化清楚。",

@@ -54,6 +54,7 @@ REPO_MAPPING = {
     "ClipMask-AI": "12_ClipMask-AI",
     "16_Wuxia-Typing-Legend": "16_Wuxia-Typing-Legend",
     "kid-stock-monopoly": "22_kid-stock-monopoly",
+    "Local-Keep-Notes": "23_Local-Keep-Notes",
 }
 
 
